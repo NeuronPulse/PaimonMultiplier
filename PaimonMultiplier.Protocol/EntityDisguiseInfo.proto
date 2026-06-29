@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+message EntityDisguiseInfo {
+    uint32 avatar_id = 1;           // Visual avatar ID (e.g. 10000073 = Albedo)
+    uint32 costume_id = 2;          // Costume override (0 = default)
+    uint32 flycloak_id = 3;         // Glider visual (0 = default)
+    uint32 skill_depot_id = 4;      // Ability visual effects
+    uint32 weapon_id = 5;           // Visual weapon (0 = hide)
+    uint32 weapon_costume_id = 6;   // Weapon skin override
+}
